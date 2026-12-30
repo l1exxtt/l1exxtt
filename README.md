@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile/spider-hero.svg" width="100%" alt="l1exxtt — Spider-Verse developer" />
+  <img src="./assets/profile/spider-banner.svg" width="100%" alt="l1exxtt — Spider-Verse developer" />
 </div>
 
 <h3 align="center">🕷️ Spider-Verse developer · сайты, Telegram-боты и автоматизация</h3>
