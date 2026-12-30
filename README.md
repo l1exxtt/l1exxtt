@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile/venom-banner.svg" width="100%" alt="l1exxtt — black Venom swinging on a web" />
+  <img src="./assets/profile/venom-swing.svg" width="100%" alt="l1exxtt — black Venom swinging on a web" />
 </div>
 
 <h3 align="center">🕷️ Spider-Verse developer · сайты, Telegram-боты и автоматизация</h3>
