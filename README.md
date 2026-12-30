@@ -2,7 +2,7 @@
   <img src="./assets/profile/spider-hero.svg" width="100%" alt="l1exxtt — Spider-Verse developer" />
 </div>
 
-<h3 align="center">🕷️ Дружелюбный соседский разработчик · Spider-Verse edition</h3>
+<h3 align="center">🕷️ Spider-Verse developer · сайты, Telegram-боты и автоматизация</h3>
 
 <p align="center">
   <a href="https://github.com/l1exxtt"><img src="https://img.shields.io/badge/GitHub-l1exxtt-E23636?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=0D1117" alt="GitHub" /></a>
@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Russo+One&amp;size=24&amp;pause=1200&amp;color=E23636&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%AF%20l1exxtt%20%E2%80%94%20%D0%B4%D1%80%D1%83%D0%B6%D0%B5%D0%BB%D1%8E%D0%B1%D0%BD%D1%8B%D0%B9%20%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%3BTelegram-%D0%B1%D0%BE%D1%82%D1%8B%20%C2%B7%20%D1%81%D0%B0%D0%B9%D1%82%D1%8B%20%C2%B7%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%C2%B7%20API%3BSpider-Sense%3A%20%D0%BA%D0%BE%D0%B4%20%D0%B3%D0%B4%D0%B5-%D1%82%D0%BE%20%D0%BF%D0%B0%D1%85%D0%BD%D0%B5%D1%82%20%D0%B1%D0%B0%D0%B3%D0%BE%D0%BC%3B%D0%A1%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D1%81%D0%B8%D0%BB%D0%BE%D0%B9%20%D0%BF%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%3BLazur%20Detail%20%D1%83%D0%B6%D0%B5%20%D0%B2%20%D1%81%D0%B5%D1%82%D0%B8%20%E2%80%94%20%D0%B7%D0%B0%D0%B3%D0%BB%D1%8F%D0%BD%D0%B8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Russo+One&size=24&pause=1200&color=E23636&center=true&vCenter=true&width=900&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%AF%20l1exxtt%20%E2%80%94%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%3BTelegram-%D0%B1%D0%BE%D1%82%D1%8B%20%C2%B7%20%D1%81%D0%B0%D0%B9%D1%82%D1%8B%20%C2%B7%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%C2%B7%20API%3BSpider-Sense%3A%20%D0%BA%D0%BE%D0%B4%20%D0%B3%D0%B4%D0%B5-%D1%82%D0%BE%20%D0%BF%D0%B0%D1%85%D0%BD%D0%B5%D1%82%20%D0%B1%D0%B0%D0%B3%D0%BE%D0%BC%3B%D0%A1%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D1%81%D0%B8%D0%BB%D0%BE%D0%B9%20%D0%BF%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%3BLazur%20Detail%20%D1%83%D0%B6%D0%B5%20%D0%B2%20%D1%81%D0%B5%D1%82%D0%B8%20%E2%80%94%20%D0%B7%D0%B0%D0%B3%D0%BB%D1%8F%D0%BD%D0%B8" alt="Typing SVG" />
 </p>
 
 <img align="left" width="190" hspace="24" src="./assets/profile/spider-mask.svg" alt="Spider-Man mask" />
 
 ### 🕷️ Кто прячется под маской?
 
-Привет! Я **Джамал** (он же **l1exxtt**) — разработчик, который превращает идеи в быстрые сайты, Telegram-ботов и автоматизацию.
+Привет! Я **l1exxtt** — разработчик, который превращает идеи в быстрые сайты, Telegram-ботов и автоматизацию.
 
 **Суперсила:** довожу задачи от идеи до запуска и объясняю всё простым языком.
 
@@ -27,7 +27,6 @@
 - 🕸️ **Стек:** JavaScript · Node.js · Python · HTML5 · CSS3 · Telegram Bot API
 - 🎯 **Сейчас:** развиваю **Lazur Detail** — сайт детейлинг-студии с каталогом, каршерингом и онлайн-записью
 - 🛠️ **Принцип:** чистый интерфейс, быстрая загрузка и никакого лишнего шума
-- 📍 **Локация:** Махачкала, Россия
 
 ## 🕸️ Spider-Arsenal
 
