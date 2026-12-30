@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 236" width="600" height="236" role="img" aria-label="Top languages: JavaScript 64.7%, CSS 26.9%, HTML 8.3%">
+  <defs>
+    <linearGradient id="gbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060911"/>
+      <stop offset="0.55" stop-color="#0A1020"/>
+      <stop offset="1" stop-color="#160810"/>
+    </linearGradient>
+    <radialGradient id="gred" cx="0.88" cy="0.12" r="0.7">
+      <stop offset="0" stop-color="#E23636" stop-opacity="0.42"/>
+      <stop offset="0.6" stop-color="#E23636" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#E23636" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gblue" cx="0.08" cy="0.95" r="0.7">
+      <stop offset="0" stop-color="#2F6FED" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#2F6FED" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2F6FED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gdots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.8" fill="#E23636"/>
+    </pattern>
+    <linearGradient id="gfade" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gdotsMask"><rect x="380" y="150" width="220" height="150" fill="url(#gfade)"/></mask>
+    <clipPath id="gclip"><rect width="600" height="300" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#gclip)">
+    <rect width="600" height="236" fill="url(#gbg)"/>
+    <rect width="600" height="236" fill="url(#gred)"/>
+    <rect width="600" height="236" fill="url(#gblue)"/>
+    <g fill="none" stroke="#E23636" stroke-width="1.1" stroke-linecap="round" opacity="0.32" ><line x1="640" y1="-40" x2="640.0" y2="380.0"/><line x1="640" y1="-40" x2="546.5" y2="369.5"/><line x1="640" y1="-40" x2="457.8" y2="338.4"/><line x1="640" y1="-40" x2="378.1" y2="288.4"/><line x1="640" y1="-40" x2="311.6" y2="221.9"/><line x1="640" y1="-40" x2="261.6" y2="142.2"/><line x1="640" y1="-40" x2="230.5" y2="53.5"/><line x1="640" y1="-40" x2="220.0" y2="-40.0"/><path d="M640.0 40.0 Q632.3 28.4 622.2 38.0 Q617.3 24.9 605.3 32.1 Q603.4 18.3 590.1 22.5 Q591.4 8.6 577.5 9.9 Q581.7 -3.4 567.9 -5.3 Q575.1 -17.3 562.0 -22.2 Q571.6 -32.3 560.0 -40.0"/><path d="M640.0 110.0 Q625.6 88.2 606.6 106.2 Q597.4 81.8 574.9 95.1 Q571.4 69.2 546.5 77.3 Q548.8 51.2 522.7 53.5 Q530.8 28.6 504.9 25.1 Q518.2 2.6 493.8 -6.6 Q511.8 -25.6 490.0 -40.0"/><path d="M640.0 180.0 Q618.8 148.0 591.0 174.5 Q577.5 138.6 544.5 158.2 Q539.3 120.2 502.8 132.0 Q506.2 93.8 468.0 97.2 Q479.8 60.7 441.8 55.5 Q461.4 22.5 425.5 9.0 Q452.0 -18.8 420.0 -40.0"/><path d="M640.0 250.0 Q612.1 207.8 575.5 242.7 Q557.6 195.4 514.2 221.3 Q507.3 171.2 459.2 186.7 Q463.6 136.4 413.3 140.8 Q428.8 92.7 378.7 85.8 Q404.6 42.4 357.3 24.5 Q392.2 -12.1 350.0 -40.0"/><path d="M640.0 320.0 Q605.3 267.7 559.9 311.0 Q537.7 252.2 483.8 284.3 Q475.3 222.1 415.5 241.5 Q421.1 178.9 358.5 184.5 Q377.9 124.7 315.7 116.2 Q347.8 62.3 289.0 40.1 Q332.3 -5.3 280.0 -40.0"/></g>
+    <rect width="600" height="236" fill="url(#ldots)" mask="url(#ldotsMask)" opacity="0.32"/>
+
+    <rect x="34" y="31" width="24" height="4" rx="2" fill="#E23636"/>
+    <rect x="62" y="31" width="10" height="4" rx="2" fill="#2F6FED"/>
+    <text x="82" y="37" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.6" fill="#FFD32A">SPIDER-TRACKER // TOP LANGUAGES</text>
+    <text x="566" y="37" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#7D8AA6">PUBLIC REPOS</text>
+
+    <g>
+          <defs><linearGradient id="gbar0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E23636"/><stop offset="1" stop-color="#FF7070"/></linearGradient></defs>
+          <text x="34" y="68" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#E8EDF7">JavaScript</text>
+          <text x="566" y="68" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#FF7070">64.7%</text>
+          <rect x="34" y="77" width="532" height="10" rx="5" fill="#1A2238"/>
+          <rect x="34" y="77" width="329" height="10" rx="5" fill="url(#gbar0)"/>
+        </g><g>
+          <defs><linearGradient id="gbar1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F6FED"/><stop offset="1" stop-color="#6C9BFF"/></linearGradient></defs>
+          <text x="34" y="113" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#E8EDF7">CSS</text>
+          <text x="566" y="113" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#6C9BFF">26.9%</text>
+          <rect x="34" y="122" width="532" height="10" rx="5" fill="#1A2238"/>
+          <rect x="34" y="122" width="137" height="10" rx="5" fill="url(#gbar1)"/>
+        </g><g>
+          <defs><linearGradient id="gbar2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD32A"/><stop offset="1" stop-color="#FFE27A"/></linearGradient></defs>
+          <text x="34" y="158" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#E8EDF7">HTML</text>
+          <text x="566" y="158" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#FFE27A">8.3%</text>
+          <rect x="34" y="167" width="532" height="10" rx="5" fill="#1A2238"/>
+          <rect x="34" y="167" width="42" height="10" rx="5" fill="url(#gbar2)"/>
+        </g>
+
+    <text x="34" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="600" fill="#7D8AA6">Данные: GitHub API · языки публичных репозиториев</text>
+    <text x="566" y="216" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FFD32A">l1exxtt</text>
+  </g>
+  <rect x="1" y="1" width="598" height="234" rx="25" fill="none" stroke="#E23636" stroke-opacity="0.45" stroke-width="2"/>
+</svg>

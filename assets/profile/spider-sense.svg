@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 44" width="360" height="44" role="img" aria-label="Spider-Sense: tingling">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A1020"/>
+      <stop offset="0.5" stop-color="#10182E"/>
+      <stop offset="1" stop-color="#160A12"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="358" height="42" rx="21" fill="url(#sbg)" stroke="#E23636" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g>
+    <circle cx="42" cy="22" r="4" fill="#FF3B3B"/>
+    <circle cx="42" cy="22" r="4" fill="none" stroke="#FF3B3B" stroke-width="1.6">
+      <animate attributeName="r" values="4;14" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="42" cy="22" r="4" fill="none" stroke="#FFD32A" stroke-width="1.2">
+      <animate attributeName="r" values="4;14" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="64" y="27" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.1" fill="#FFD32A">SPIDER-SENSE:<tspan fill="#F1F5F9" dx="8">TINGLING</tspan></text>
+  <path d="M318 15 L328 22 L318 29" fill="none" stroke="#E23636" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  <path d="M330 15 L340 22 L330 29" fill="none" stroke="#2F6FED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+</svg>
